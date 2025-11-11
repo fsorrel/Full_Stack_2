@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titulo": "Portfolio Personal",
+    "descripcion": "Portfolio desarrollado con React y TypeScript.",
+    "imagen": "https://via.placeholder.com/400x300",
+    "tecnologias": ["React", "TypeScript", "Bootstrap"],
+    "repositorio": "https://github.com/fsorrel/Full_Stack_2",
+    "fecha": "2024-10-20"
+  },
+  {
+    "id": 2,
+    "titulo": "E-commerce",
+    "descripcion": "Tienda online con carrito de compras...",
+    "imagen": "https://via.placeholder.com/400x300",
+    "tecnologias": ["React", "Node.js", "MongoDB"],
+    "demoLink": "https://ejemplo.com",
+    "fecha": "2024-09-15"
+  }
+]
